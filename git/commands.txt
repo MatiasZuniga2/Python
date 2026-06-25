@@ -1,0 +1,24 @@
+pwd= print work directory ("donde estas parado")
+ls= listar las directorios dentro del pwd
+
+cd = change directory (cambiar carpeta)
+cd = ir atras un nivel
+touch = crea un archivo
+rm (remove) = rm + nombre del archivo
+
+mkdir = make directory = mkdir +nombre de la carpeta
+rmdir = borrar el directorio 
+
+mv = cambia el nombre
+
+GIT
+
+git add + nombre del archivo = agrga el archivo a git para que conozca los cambios que vamos a hacer
+
+u = untracked o sea que git no sigue este archivo
+a = added
+m = modified / modificado
+
+git commit -m "mensaje del commit" = git guarda los cambios de tu archivo 
+
+code . : abre vscode desde la carpetaS

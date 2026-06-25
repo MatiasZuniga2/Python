@@ -1,0 +1,9 @@
+rm para borrar 
+clave git: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOCtz1XOjy6SkwO9R+Dki+0Vw37jBrY5O+Ig/HC6x21l matias10zgamboa@gmail.com
+
+
+la forma mas sencilla de linkear git con git hub es : 
+
+1. crear un repositorio  en github
+2. clonar ese repositorio vacio
+3.crear los archivos y luego pushearlos a github
