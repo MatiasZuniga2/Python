@@ -1,0 +1,200 @@
+* {
+    font-size: 10px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+:root {
+    --background-color: #FFFFFF;
+    --menu-link-active: #CFEB0C;
+    --menu-link-hover: #EAEFEA;
+    --banner-color: #CFEB0C;
+
+
+
+    --title-color: #2D5D2A;
+    --title-font-size: 3rem;
+    --subtitle-font-size: 2.5rem;
+    --text-font-size: 1.6rem;
+    --text-color: #333333;
+    --font-family: Arial, Helvetica, sans-serif;
+    --menu-links-font-size: 1.5rem;
+    --menu-links-color: grey;
+    --facebook-color: #1773EA;
+    --google-color-red: #EA4334;
+}
+
+
+html{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.title,
+.subtitle  {
+
+    color:var(--title-color)
+
+
+
+}
+
+
+.menu{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+/*     border: 5px solid green; */
+    margin-left: 1.4rem;
+    margin-top: 1.15rem;
+}
+
+.list-item{
+    list-style: none;
+}
+
+
+.menu-image--container {
+    flex-basis: 40%;
+/*     border: 1px solid yellowgreen; */
+
+}
+
+.logo {
+    width: 45%;
+/*     border: 1px solid red; */
+}
+
+.main-menu{
+    flex-basis: 60%;
+    margin: auto auto;
+}
+
+.main-manu-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: var(--manu-links-font-size);
+}
+
+.list-item{
+    font-size: var(--manu-links-font-size);
+    text-decoration: none;
+    color: var(--menu-likins-color);
+}
+
+.list-item a:hover{
+    color: var(--title-color);
+}
+
+.icon {
+
+    width: 2.2rem;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.icon-container {
+
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+
+}
+
+.link {
+    text-decoration: none;
+    color: var(--menu-links-color);
+    
+}
+
+.popup_container_display_none {
+
+    display: none;
+
+}
+
+.popup_container {
+
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.popup {
+
+    padding: 5rem;
+    border: 1px solid green;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.4rem;
+    box-shadow: 100px 100px 100px 1px #aaaaaa;
+    border-radius: 1rem;
+
+}
+
+.popup h2 {
+
+    font-size: 3.3rem;
+    
+}
+
+.popup p {
+
+    font-size: 1.8rem;
+
+}
+
+.popup button {
+
+    font-size: 2rem;
+    padding: 2rem;
+    border-radius: 3rem;
+    width: 80rem;
+}
+
+.facebook_btn {
+
+    background-color: var(--facebook-color);
+    font-weight: bold;
+    color: white;
+
+}
+
+.google_btn {
+
+    background-color: var(--google-color-red);
+    font-weight: bold;
+    color: white;
+}
+
+.email_btn{
+
+    background-color: white;
+    font-weight: bold;
+    color: var(--title-color);
+    border: 3px solid var(--title-color);
+}
+
+.popup a {
+
+    text-decoration: none;
+    font-size: 2rem;
+    color: var(--title-color);
+}
+
+.popup a:hover {
+
+    text-decoration: underline;
+}
+
+
