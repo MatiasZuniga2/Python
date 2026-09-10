@@ -10,7 +10,8 @@
     --background-color: #FFFFFF;
     --menu-link-active: #CFEB0C;
     --menu-link-hover: #EAEFEA;
-    --banner-color: #CFEB0C;
+    --banner-color: #F0F9B4;
+    
 
 
 
@@ -283,6 +284,8 @@ html{
     padding: 4rem;
     width: 100%;
     overflow: hidden;
+    margin-bottom: 6rem;
+     /*  */
 
 }
 
@@ -307,5 +310,49 @@ html{
 }
 
 
+.banner_container {
+    background-color: var(--banner-color);
+    padding: 2rem;
+    display: flex;
+    border-radius: 1rem;
+}
+
+.img_container{
+
+    flex-basis: 20%;
+
+}
+
+.banner_container_right{
+
+    flex-basis: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.banner_logo{
+
+    width: 9rem;
 
 
+}
+
+.banner_text{
+
+    font-size: 1.8rem;
+    color: var(--title-color);
+}
+
+.container_right_arrow{
+
+    width: 3rem;
+    color: var(--title-color);
+
+}
+
+.banner_link{
+
+    text-decoration: none;
+
+}
